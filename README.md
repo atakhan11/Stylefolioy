@@ -1,4 +1,3 @@
-StyleFolio
 StyleFolio is an AI-powered web application that helps users manage their virtual wardrobe and generate outfit recommendations based on weather, events, and user preferences.
 
 🚀 Features
