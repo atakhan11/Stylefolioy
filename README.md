@@ -1,64 +1,25 @@
-\# StyleFolio
+StyleFolio
+StyleFolio is an AI-powered web application that helps users manage their virtual wardrobe and generate outfit recommendations based on weather, events, and user preferences.
 
-
-
-StyleFolio is a full-stack virtual wardrobe application that helps users organize clothing, create outfits, plan what to wear, and get AI-powered styling suggestions.
-
-
-
-This repository contains both the React frontend and the Express backend.
-
-
-
-\## Features
-
-
-
-\- User registration and login with JWT authentication
-
-\- Google OAuth sign-in
-
-\- Personal wardrobe and clothing management
-
-\- Outfit creation and calendar planning
-
-\- AI-powered styling advice
-
-\- Wishlist management
-
-\- User messaging
-
-\- Profile management and password reset
-
-\- Admin pages for managing users and clothing
-
-\- Stripe payment integration
-
-
-
-\## Tech Stack
-
-
-
-| Area | Technologies |
-
-| --- | --- |
-
-| Frontend | React, Vite, Redux Toolkit, React Router, Axios |
-
-| Backend | Node.js, Express, Mongoose |
-
-| Database | MongoDB Atlas |
-
-| Authentication | JWT, Passport, Google OAuth |
-
-| Media | Cloudinary |
-
-| Messaging | Firebase Realtime Database |
-
-| AI | Groq |
-
-| Payments | Stripe |
+🚀 Features
+Add and categorize clothing items
+Generate outfit recommendations
+API integration for dynamic data (weather, etc.)
+Responsive design for all devices
+State management using Redux / Context API
+Optimized UI with modern React practices
+Integrated AI chatbot for interactive user assistance
+Weather-based AI-driven outfit recommendation system
+🛠 Tech Stack
+React
+JavaScript (ES6+)
+Node.js
+Redux / Context API
+Axios
+Vite
+CSS / Responsive Design
+🔗 API
+This project integrates external APIs to fetch real-time data such as weather information.
 
 
 
