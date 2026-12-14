@@ -30,7 +30,7 @@ app.use(cookieParser());
 
 app.use(
     session({
-        secret: process.env.SESSION_SECRET || 'supersecretkey', 
+        secret: process.env.SESSION_SECRET, 
         resave: false,
         saveUninitialized: false,
     })
@@ -53,9 +53,19 @@ app.use('/api/payments', paymentRoutes);
 const __dirname = path.resolve();
 app.use(express.static(path.join(__dirname, 'public')));
 
-connectDB();
+const startServer = async () => {
+    try {
+        await connectDB();
 
-const PORT = process.env.PORT || 5000; 
-app.listen(PORT, () => {
-    console.log(`Server ${PORT} portunda işləyir...`);
-});
+        const PORT = process.env.PORT || 5000;
+
+        app.listen(PORT, () => {
+            console.log(`Server ${PORT} portunda işləyir...`);
+        });
+    } catch (error) {
+        console.error('Server başlatma xətası:', error);
+        process.exit(1);
+    }
+};
+
+startServer();
