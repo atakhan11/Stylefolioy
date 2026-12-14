@@ -20,6 +20,13 @@ import paymentRoutes from './router/paymentRoutes.js';
 
 const app = express();
 
+app.get('/', (req, res) => {
+    res.json({
+        success: true,
+        message: 'StyleFolio API is running!'
+    });
+});
+
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 app.use(cors({
