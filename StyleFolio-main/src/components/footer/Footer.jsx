@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn } from 'react-icons/fa';
 import styles from './Footer.module.css';
-import logo from '../../assets/StyleFolio.png'; 
+import logo from '../../assets/Stylefolio.png'; 
 
 const Footer = () => {
     return (
