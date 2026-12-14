@@ -9,7 +9,7 @@ import { logout, selectUser } from '../../redux/reducers/userSlice';
 import { useTheme } from '../../context/ThemeContext'; 
 
 import styles from './Header.module.css';
-import logo from '../../assets/StyleFolio.png';
+import logo from '../../assets/Stylefolio.png';
 import { FaBars, FaMoon, FaSignOutAlt, FaSun, FaTimes, FaUserEdit } from 'react-icons/fa';
 
 const getImageUrl = (imagePath) => {
