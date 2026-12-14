@@ -5,7 +5,7 @@ import { useDispatch } from 'react-redux';
 import { useNavigate, Link } from 'react-router-dom';
 import { registerUser } from '../../redux/reducers/userSlice'; 
 import { unwrapResult } from '@reduxjs/toolkit';
-import styles from './Signup.module.css';
+import styles from './SignUp.module.css';
 import { API_BASE_URL } from '../../config/api';
 
 const SignupPage = () => {
